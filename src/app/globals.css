@@ -31,7 +31,7 @@ html {
 body {
   background: var(--cream);
   color: var(--ink);
-  font-family: var(--font-body), system-ui, sans-serif;
+  font-family: var(--font-body), "Quicksand", ui-rounded, "Segoe UI", system-ui, sans-serif;
   overflow-x: clip;
 }
 

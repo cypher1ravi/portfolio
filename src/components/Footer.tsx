@@ -20,9 +20,12 @@ export default function Footer() {
             </ul>
           </nav>
         </div>
-        <p className="mt-8 text-sm">
-          © 2026 {site.name}. Designed &amp; built with Next.js.
-        </p>
+        <div className="mt-8 flex flex-col items-start justify-between gap-2 text-sm sm:flex-row sm:items-center">
+          <p>© 2026 {site.name}. Crafted with care &amp; lots of coffee.</p>
+          <p className="text-cream/45">
+            Thanks for scrolling — let&apos;s build something great together.
+          </p>
+        </div>
       </div>
     </footer>
   );
